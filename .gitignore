@@ -1,0 +1,5 @@
+\build
+.vscode/
+\googletest
+/Generate_Orders/orders.txt
+.DS_Store
